@@ -11,14 +11,14 @@ def get_transactions_data
 		puts "What do you want to send ?"
 		what = gets.chomp
 		puts "" 
-		puts "How much quantity ?"
-		qty  = gets.chomp
+		puts "When You want to send it (DD/MM/YYYY) ?"
+		date  = gets.chomp
 		puts "" 
 		puts "Who do you want to send it to ?"
 		to 	 = gets.chomp
 
 		transaction = Hash[from: "#{from}", to: "#{to}", 
-											 what: "#{what}", qty: "#{qty}"]
+											 what: "#{what}", date: "#{date}"]
 		transactions_block << transaction
 
 		puts "" 

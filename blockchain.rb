@@ -40,8 +40,8 @@ def create_first_block
 	i = 0
 	instance_variable_set( "@b#{i}", 
 												 Block.first( 
-													{ from: "Dutchgrown", to: "Vincent", what: "Tulip Bloemendaal Sunset", qty: 10 },
-													{ from: "Keukenhof", to: "Anne", what: "Tulip Semper Augustus", qty: 7 } )
+													{ from: "Diego", to: "Juan", what: "hoy es un dia muy bonito", date: "27/2/2026" },
+													{ from: "Keukenhof", to: "Anne", what: "Tulip Semper Augustus", date: "7/3/2026" } )
 											 )
 	LEDGER << @b0
 	pp @b0
